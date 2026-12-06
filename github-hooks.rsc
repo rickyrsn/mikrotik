@@ -1,11 +1,11 @@
 # Script untuk menambahkan IP Address GitHub Github Hooks
 # ke RouterOS dalam ADDRESS-LIST dengan nama "github_hooks"
 # Script created by: rickyrsn <https://github.com/rickyrsn>
-# Generated at 06 December 2026 05:53:54 WIB ... 9 lines
-# Generated in 0.269 seconds
+# Generated at 07 December 2026 06:01:16 WIB ... 9 lines
+# Generated in 0.048 seconds
 # How-to: https://docs.github.com/en/rest/meta
 
-/sys note set show-at-login=yes note="Using github-hooks.rsc from https://github.com/rickyrsn/mikrotik, 06 December 2026 05:53:54 WIB, 9 lines."
+/sys note set show-at-login=yes note="Using github-hooks.rsc from https://github.com/rickyrsn/mikrotik, 07 December 2026 06:01:16 WIB, 9 lines."
 
 /ip firewall address-list
 rem [find list="github_hooks"]
