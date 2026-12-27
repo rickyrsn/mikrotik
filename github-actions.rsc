@@ -1,11 +1,11 @@
 # Script untuk menambahkan IP Address GitHub Github Actions
 # ke RouterOS dalam ADDRESS-LIST dengan nama "github_actions"
 # Script created by: rickyrsn <https://github.com/rickyrsn>
-# Generated at 27 December 2026 03:36:46 WIB ... 7475 lines
-# Generated in 0.149 seconds
+# Generated at 28 December 2026 04:13:31 WIB ... 7475 lines
+# Generated in 0.099 seconds
 # How-to: https://docs.github.com/en/rest/meta
 
-/sys note set show-at-login=yes note="Using github-actions.rsc from https://github.com/rickyrsn/mikrotik, 27 December 2026 03:36:46 WIB, 7475 lines."
+/sys note set show-at-login=yes note="Using github-actions.rsc from https://github.com/rickyrsn/mikrotik, 28 December 2026 04:13:31 WIB, 7475 lines."
 
 /ip firewall address-list
 rem [find list="github_actions"]
