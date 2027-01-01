@@ -1,11 +1,11 @@
 # Script untuk menambahkan IP Address Uptime Robot
 # ke RouterOS dalam ADDRESS-LIST dengan nama "uptimerobot"
 # Script created by: rickyrsn <https://github.com/rickyrsn>
-# Generated at 01 January 2027 05:26:50 WIB ... 103 lines
-# Generated in 0.522 seconds
+# Generated at 02 January 2027 05:30:20 WIB ... 103 lines
+# Generated in 0.455 seconds
 # How-to: https://uptimerobot.com/
 
-/sys note set show-at-login=yes note="Using uptime-robot.rsc from https://github.com/rickyrsn/mikrotik, 01 January 2027 05:26:50 WIB, 103 lines."
+/sys note set show-at-login=yes note="Using uptime-robot.rsc from https://github.com/rickyrsn/mikrotik, 02 January 2027 05:30:20 WIB, 103 lines."
 
 /ip firewall address-list
 rem [find list="uptimerobot"]
